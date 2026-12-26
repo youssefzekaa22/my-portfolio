@@ -58,11 +58,10 @@ header .glass{
   -webkit-backdrop-filter:blur(20px) saturate(140%);
   backdrop-filter:blur(20px) saturate(140%);
 }
-/* phones: the pill floats 12px below the top edge, so a short fade above it
-   takes content out under the bar instead of leaving a line of text in the
-   gutter. Desktop has enough margin that it does not need this. */
-@media (max-width:639px){
-  header::before{
+/* the pill floats a few px below the top edge, so a short fade above it takes
+   content out under the bar instead of leaving a clipped line of text in the
+   gutter. Same at every width. */
+header::before{
     content:"";
     position:absolute;
     left:0;right:0;top:0;
@@ -70,7 +69,6 @@ header .glass{
     background:linear-gradient(#0b1320 0,#0b1320 62%,rgba(11,19,32,0) 100%);
     pointer-events:none;
     z-index:-1;
-  }
 }
 </style>
 </head>
